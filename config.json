@@ -1,0 +1,54 @@
+{
+  "name": "Shop Desk",
+  "accent": "#904059",
+  "category": "Support / Inbox",
+  "title": "An answer or a handoff",
+  "description": "Check each question against public shop policies. Route gaps to a local owner inbox.",
+  "go": "Review reply",
+  "port": 8316,
+  "fields": [
+    [
+      "store",
+      "Store",
+      "text",
+      "Pine"
+    ],
+    [
+      "channel",
+      "Channel",
+      [
+        "Chat",
+        "Email"
+      ],
+      "Chat"
+    ],
+    [
+      "thread",
+      "Conversation ID",
+      "text",
+      "CHAT-01"
+    ],
+    [
+      "message",
+      "Customer message",
+      "area",
+      "Saturday pickup? Free delivery?"
+    ],
+    [
+      "rules",
+      "Published rules · ID | store | channel | expiry | keywords | answer",
+      "area",
+      "P12|Pine|Chat|2030-06-01|pickup,自提|Saturday pickup is available 10:00–16:00.\nP20|Pine|Chat|2030-06-01|returns|Unopened items may be returned within 14 days."
+    ],
+    [
+      "queue",
+      "Owner queue",
+      [
+        "Online",
+        "Offline"
+      ],
+      "Online"
+    ]
+  ],
+  "id": "shop-desk"
+}
